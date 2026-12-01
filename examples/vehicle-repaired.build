@@ -1,0 +1,20 @@
+[virtual=x86_64,bios] .bootstrap = {
+    startup-x86 -D8250..115200
+    PATH=/proc/boot LD_LIBRARY_PATH=/proc/boot procnto-smp-instr
+}
+
+[+script] telemetry-startup = {
+    display_msg Starting the vehicle telemetry gateway
+    bs-vehiclebus 850 &
+    bs-cabin-prep 300
+    waitfor /dev/bs-vehiclebus 0.6
+    bs-frame-reader
+    display_msg Telemetry startup script finished
+}
+
+# Executables are produced by scripts/build-qnx.cjs.
+libc.so
+/usr/lib/ldqnx-64.so.2=ldqnx-64.so.2
+bs-vehiclebus=stage/bs-vehiclebus
+bs-cabin-prep=stage/bs-cabin-prep
+bs-frame-reader=stage/bs-frame-reader

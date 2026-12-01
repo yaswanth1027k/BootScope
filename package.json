@@ -1,0 +1,15 @@
+{
+  "name": "bootscope-qnx",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A boot dependency workbench for QNX SDP 8.0 mkifs scripts",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node cli.cjs examples/vehicle.build examples/vehicle.json --scenario \"Cold start\"",
+    "build:qnx": "node scripts/build-qnx.cjs"
+  }
+}

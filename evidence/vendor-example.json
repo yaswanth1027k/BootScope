@@ -1,0 +1,27 @@
+{
+  "matches": true,
+  "commands": [
+    {
+      "line": 11,
+      "name": "display_msg",
+      "background": false
+    },
+    {
+      "line": 15,
+      "name": "devc-ser8250",
+      "background": true
+    },
+    {
+      "line": 16,
+      "name": "reopen",
+      "background": false
+    },
+    {
+      "line": 17,
+      "name": "sh",
+      "background": true
+    }
+  ],
+  "modeledMs": 200,
+  "verdict": "PASS"
+}

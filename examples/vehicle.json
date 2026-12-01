@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "budgetMs": 1000,
+  "services": {
+    "bs-vehiclebus": {
+      "foregroundMs": "persistent",
+      "provides": {
+        "/dev/bs-vehiclebus": 850
+      },
+      "needs": [],
+      "args": [
+        "850"
+      ]
+    },
+    "bs-cabin-prep": {
+      "foregroundMs": 300,
+      "provides": {},
+      "needs": [],
+      "args": [
+        "300"
+      ]
+    },
+    "bs-frame-reader": {
+      "foregroundMs": 0,
+      "provides": {},
+      "needs": [
+        "/dev/bs-vehiclebus"
+      ],
+      "args": []
+    }
+  },
+  "scenarios": {
+    "Warm start": {
+      "/dev/bs-vehiclebus": 120
+    },
+    "Cold start": {},
+    "Bus offline": {
+      "/dev/bs-vehiclebus": null
+    }
+  }
+}

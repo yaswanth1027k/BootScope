@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BootScope · Vehicle telemetry</title><link rel="stylesheet" href="web/style.css"></head>
+<body>
+<header><div class="brand"><span aria-hidden="true" class="glyph"><i></i><i></i><i></i><i></i></span>BootScope</div><span class="headrule"></span><span class="product">Boot dependency workbench</span><button id="export" class="headbutton">Export report ↓</button></header>
+<main><div class="context"><span class="dot"></span> QNX SDP 8.0 <b>/</b> mkifs <b>/</b> <span id="filename">vehicle.build</span></div>
+<div class="title"><div><h1>Startup analysis</h1><p id="summary">Vehicle telemetry gateway</p></div><div class="viewtabs"><button id="viewRun" aria-pressed="true">Workbench</button><button id="viewSource" aria-pressed="false">Source &amp; contract</button></div></div>
+<div id="errorbox" role="alert" hidden></div>
+<section id="editor" hidden><div class="panelhead"><div><h2>Buildfile &amp; timing contract</h2><p>Paste or import both inputs, then run the analysis.</p></div><button id="analyze" class="primary">Run analysis →</button></div>
+<div class="editgrid"><label>mkifs buildfile <input type="file" id="buildFile" accept=".build,.txt"><textarea id="source" spellcheck="false" aria-label="Buildfile source"></textarea></label>
+<label>Service contract <input type="file" id="contractFile" accept=".json"><textarea id="contract" spellcheck="false" aria-label="Service timing contract"></textarea></label></div></section>
+<section id="results"><div class="scenarios"><div class="field"><strong>Boot condition</strong><div id="scenarioList" role="group" aria-label="Boot condition"></div></div><div id="variant"></div></div>
+<div class="metrics"><article><small>Replay verdict</small><strong id="verdict"></strong></article><article><small>Script elapsed</small><strong id="elapsed"></strong></article><article><small>Startup budget</small><strong id="budget"></strong></article><article><small>Findings</small><strong id="count"></strong></article></div>
+<div class="workgrid"><section class="panel"><div class="panelhead"><div><h2>Startup timeline</h2><p>Service launches and path readiness</p></div><span class="tag">MODELED · ms</span></div><div id="timeline"></div><div class="legend"><span><i class="key work"></i>Foreground work</span><span><i class="key wait"></i>Path wait</span><span><i class="key ready"></i>Path ready</span></div></section>
+<aside class="panel" id="inspection"><div class="panelhead"><h2>Findings</h2></div><div id="findings"></div><div class="actionzone"><button id="repair" class="primary" hidden>Preview verified wait →</button><button id="undo" hidden>Restore original</button></div></aside></div>
+<section class="panel events"><div class="panelhead"><div><h2>Execution trace</h2><p>Each event points back to its buildfile line.</p></div><span class="tag" id="eventCount"></span></div><div class="tablescroll"><table><thead><tr><th>Line</th><th>Command</th><th>Start</th><th>Finish</th><th>Observation</th></tr></thead><tbody id="rows"></tbody></table></div></section></section>
+<footer>BootScope <span>Contract-based simulation · milliseconds from script entry</span></footer></main>
+<script src="src/engine.js"></script><script src="web/demo.js"></script><script src="web/app.js"></script></body></html>

@@ -1,0 +1,212 @@
+[
+  {
+    "formatVersion": 1,
+    "basis": "contract-model",
+    "scenario": "Warm start",
+    "verdict": "PASS",
+    "complete": true,
+    "stalled": false,
+    "elapsedMs": 300,
+    "budgetMs": 1000,
+    "resources": [
+      {
+        "path": "/dev/bs-vehiclebus",
+        "at": 120
+      }
+    ],
+    "findings": [],
+    "events": [
+      {
+        "line": 7,
+        "name": "display_msg",
+        "start": 0,
+        "end": 0,
+        "kind": "marker",
+        "detail": "Starting the vehicle telemetry gateway",
+        "background": false
+      },
+      {
+        "line": 8,
+        "name": "bs-vehiclebus",
+        "start": 0,
+        "end": 0,
+        "kind": "service",
+        "detail": "Background launch",
+        "background": true
+      },
+      {
+        "line": 9,
+        "name": "bs-cabin-prep",
+        "start": 0,
+        "end": 300,
+        "kind": "service",
+        "detail": "Foreground work",
+        "background": false
+      },
+      {
+        "line": 10,
+        "name": "bs-frame-reader",
+        "start": 300,
+        "end": 300,
+        "kind": "service",
+        "detail": "Foreground work",
+        "background": false
+      },
+      {
+        "line": 11,
+        "name": "display_msg",
+        "start": 300,
+        "end": 300,
+        "kind": "marker",
+        "detail": "Telemetry startup script finished",
+        "background": false
+      }
+    ]
+  },
+  {
+    "formatVersion": 1,
+    "basis": "contract-model",
+    "scenario": "Cold start",
+    "verdict": "FAIL",
+    "complete": true,
+    "stalled": false,
+    "elapsedMs": 300,
+    "budgetMs": 1000,
+    "resources": [
+      {
+        "path": "/dev/bs-vehiclebus",
+        "at": 850
+      }
+    ],
+    "findings": [
+      {
+        "code": "EARLY_USE",
+        "level": "error",
+        "line": 10,
+        "at": 300,
+        "path": "/dev/bs-vehiclebus",
+        "explanation": "bs-frame-reader needs /dev/bs-vehiclebus at 300 ms (ready at 850 ms)."
+      }
+    ],
+    "events": [
+      {
+        "line": 7,
+        "name": "display_msg",
+        "start": 0,
+        "end": 0,
+        "kind": "marker",
+        "detail": "Starting the vehicle telemetry gateway",
+        "background": false
+      },
+      {
+        "line": 8,
+        "name": "bs-vehiclebus",
+        "start": 0,
+        "end": 0,
+        "kind": "service",
+        "detail": "Background launch",
+        "background": true
+      },
+      {
+        "line": 9,
+        "name": "bs-cabin-prep",
+        "start": 0,
+        "end": 300,
+        "kind": "service",
+        "detail": "Foreground work",
+        "background": false
+      },
+      {
+        "line": 10,
+        "name": "bs-frame-reader",
+        "start": 300,
+        "end": 300,
+        "kind": "service",
+        "detail": "Dependency unavailable",
+        "background": false
+      },
+      {
+        "line": 11,
+        "name": "display_msg",
+        "start": 300,
+        "end": 300,
+        "kind": "marker",
+        "detail": "Telemetry startup script finished",
+        "background": false
+      }
+    ]
+  },
+  {
+    "formatVersion": 1,
+    "basis": "contract-model",
+    "scenario": "Bus offline",
+    "verdict": "FAIL",
+    "complete": true,
+    "stalled": false,
+    "elapsedMs": 300,
+    "budgetMs": 1000,
+    "resources": [
+      {
+        "path": "/dev/bs-vehiclebus",
+        "at": null
+      }
+    ],
+    "findings": [
+      {
+        "code": "EARLY_USE",
+        "level": "error",
+        "line": 10,
+        "at": 300,
+        "path": "/dev/bs-vehiclebus",
+        "explanation": "bs-frame-reader needs /dev/bs-vehiclebus at 300 ms (no ready path scheduled)."
+      }
+    ],
+    "events": [
+      {
+        "line": 7,
+        "name": "display_msg",
+        "start": 0,
+        "end": 0,
+        "kind": "marker",
+        "detail": "Starting the vehicle telemetry gateway",
+        "background": false
+      },
+      {
+        "line": 8,
+        "name": "bs-vehiclebus",
+        "start": 0,
+        "end": 0,
+        "kind": "service",
+        "detail": "Background launch",
+        "background": true
+      },
+      {
+        "line": 9,
+        "name": "bs-cabin-prep",
+        "start": 0,
+        "end": 300,
+        "kind": "service",
+        "detail": "Foreground work",
+        "background": false
+      },
+      {
+        "line": 10,
+        "name": "bs-frame-reader",
+        "start": 300,
+        "end": 300,
+        "kind": "service",
+        "detail": "Dependency unavailable",
+        "background": false
+      },
+      {
+        "line": 11,
+        "name": "display_msg",
+        "start": 300,
+        "end": 300,
+        "kind": "marker",
+        "detail": "Telemetry startup script finished",
+        "background": false
+      }
+    ]
+  }
+]
