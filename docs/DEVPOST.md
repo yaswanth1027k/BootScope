@@ -26,7 +26,7 @@ In QEMU, the guest identified itself as QNX 8.0.0. During the original cold boot
 
 Open `index.html` and select **Cold start → Preview verified wait → Bus offline**. Use the source-line links to inspect the boot script. Run `node --test` to check the parser, replay logic, repair behavior and CLI. The demonstration video shows the tool functioning on its intended Windows host.
 
-[Watch the 59-second demonstration](https://www.youtube.com/watch?v=EEnR-O-9l-g)
+[Watch the narrated 59-second demonstration](https://www.youtube.com/watch?v=6w79r0hfzP8)
 
 ## Codelab
 

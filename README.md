@@ -2,7 +2,7 @@
 
 A startup dependency workbench for QNX SDP 8.0. BootScope reads the inline startup script in an `mkifs` buildfile and asks whether each consumer reaches its first device access after its provider publishes the pathname. A vehicle telemetry gateway is the worked example.
 
-[Watch the 59-second demo](https://www.youtube.com/watch?v=EEnR-O-9l-g) · [Try the codelab](docs/CODELAB.md)
+[Watch the narrated 59-second demo](https://www.youtube.com/watch?v=6w79r0hfzP8) · [Try the codelab](docs/CODELAB.md)
 
 **Verified on QNX OS 8.0.0 in QEMU.** In a cold boot the native reader failed to open `/dev/bs-vehiclebus`. In a second boot with the one-line wait it read synthetic frame 1. QNX SDP 8.0 compiled the three x86_64 probes and built both image files. [Guest serial output](evidence/qnx-guest.txt) · [Build manifest](evidence/native-build.json) · [Reproduce both boots](docs/TARGET.md)
 
