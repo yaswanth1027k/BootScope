@@ -1,0 +1,48 @@
+{
+  "target": "QNX SDP 8.0 x86_64",
+  "compiler": "Toolchain:  12.2.0\tVersion:  gcc_ntox86_64",
+  "artifacts": [
+    {
+      "file": "bs-vehiclebus",
+      "bytes": 13928,
+      "sha256": "1c458fbca171e2dbbfa8935c29942426fdd468ec8dbfd9c8c51e8e2b99fb5684",
+      "interpreter": "/usr/lib/ldqnx-64.so.2",
+      "needed": [
+        "libc.so.6",
+        "libgcc_s.so.1"
+      ]
+    },
+    {
+      "file": "bs-cabin-prep",
+      "bytes": 9432,
+      "sha256": "9bf9fbf9d1f9e8e952b4dba51aded4ea630a567cba5f0664c8d82d04d290e5cc",
+      "interpreter": "/usr/lib/ldqnx-64.so.2",
+      "needed": [
+        "libc.so.6",
+        "libgcc_s.so.1"
+      ]
+    },
+    {
+      "file": "bs-frame-reader",
+      "bytes": 9520,
+      "sha256": "d3b133a4a242f0e582243abab6109edeb5731b6684d0345310d8fcd3a9cd183e",
+      "interpreter": "/usr/lib/ldqnx-64.so.2",
+      "needed": [
+        "libc.so.6",
+        "libgcc_s.so.1"
+      ]
+    },
+    {
+      "file": "vehicle.ifs",
+      "bytes": 2289732,
+      "sha256": "2eefb230c23cda18f9a1aca219f6fc8a55fa8068871e40c84b24e4eacf9f1c22",
+      "inventory": "vehicle-dumpifs.txt"
+    },
+    {
+      "file": "vehicle-repaired.ifs",
+      "bytes": 2289732,
+      "sha256": "10f316c364fc69c85e7fbdeaccf63ab5580f5ebb12fbf131735e92271e8b3165",
+      "inventory": "vehicle-repaired-dumpifs.txt"
+    }
+  ]
+}

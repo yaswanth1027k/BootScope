@@ -13,6 +13,7 @@
 
 # Executables are produced by scripts/build-qnx.cjs.
 libc.so
+libgcc_s.so.1
 /usr/lib/ldqnx-64.so.2=ldqnx-64.so.2
 bs-vehiclebus=stage/bs-vehiclebus
 bs-cabin-prep=stage/bs-cabin-prep

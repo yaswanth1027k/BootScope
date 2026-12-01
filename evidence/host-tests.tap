@@ -2,133 +2,133 @@ TAP version 13
 # Subtest: matrix JSON and failure exit code
 ok 1 - matrix JSON and failure exit code
   ---
-  duration_ms: 56.9285
+  duration_ms: 84.2831
   type: 'test'
   ...
 # Subtest: single qualified scenario succeeds, invalid CLI exits 2
 ok 2 - single qualified scenario succeeds, invalid CLI exits 2
   ---
-  duration_ms: 200.8754
+  duration_ms: 285.0006
   type: 'test'
   ...
 # Subtest: write-fix replays and refuses to overwrite an existing file
 ok 3 - write-fix replays and refuses to overwrite an existing file
   ---
-  duration_ms: 157.7242
+  duration_ms: 228.7103
   type: 'test'
   ...
 # Subtest: cold first-use is traced to the exact original line
 ok 4 - cold first-use is traced to the exact original line
   ---
-  duration_ms: 2.7942
+  duration_ms: 2.2237
   type: 'test'
   ...
 # Subtest: warm bus completes while the cabin work runs
 ok 5 - warm bus completes while the cabin work runs
   ---
-  duration_ms: 0.2574
+  duration_ms: 0.271
   type: 'test'
   ...
 # Subtest: changed launch arguments require a fresh service contract
 ok 6 - changed launch arguments require a fresh service contract
   ---
-  duration_ms: 0.2545
+  duration_ms: 0.261
   type: 'test'
   ...
 # Subtest: suggestion is the full checked-in repaired buildfile
 ok 7 - suggestion is the full checked-in repaired buildfile
   ---
-  duration_ms: 0.4365
+  duration_ms: 0.4898
   type: 'test'
   ...
 # Subtest: wait has zero cost when path is already ready
 ok 8 - wait has zero cost when path is already ready
   ---
-  duration_ms: 0.1978
+  duration_ms: 0.2184
   type: 'test'
   ...
 # Subtest: unavailable bus survives as a counterexample
 ok 9 - unavailable bus survives as a counterexample
   ---
-  duration_ms: 0.9274
+  duration_ms: 0.7681
   type: 'test'
   ...
 # Subtest: budget failure prevents a repair recommendation
 ok 10 - budget failure prevents a repair recommendation
   ---
-  duration_ms: 0.8834
+  duration_ms: 0.3133
   type: 'test'
   ...
 # Subtest: a persistent foreground provider prevents later actions
 ok 11 - a persistent foreground provider prevents later actions
   ---
-  duration_ms: 0.1424
+  duration_ms: 0.1487
   type: 'test'
   ...
 # Subtest: short waits expire and replay continues with exact source provenance
 ok 12 - short waits expire and replay continues with exact source provenance
   ---
-  duration_ms: 0.2002
+  duration_ms: 0.7355
   type: 'test'
   ...
 # Subtest: quoted arguments, trailing comments, standalone attributes and multiple scripts
 ok 13 - quoted arguments, trailing comments, standalone attributes and multiple scripts
   ---
-  duration_ms: 0.3
+  duration_ms: 0.329
   type: 'test'
   ...
 # Subtest: includes and external scripts cannot earn a full pass
 ok 14 - includes and external scripts cannot earn a full pass
   ---
-  duration_ms: 0.3162
+  duration_ms: 0.2837
   type: 'test'
   ...
 # Subtest: absolute service paths resolve by executable basename
 ok 15 - absolute service paths resolve by executable basename
   ---
-  duration_ms: 0.1668
+  duration_ms: 0.1464
   type: 'test'
   ...
 # Subtest: external waitfor cannot silently acquire internal semantics
 ok 16 - external waitfor cannot silently acquire internal semantics
   ---
-  duration_ms: 0.1802
+  duration_ms: 0.167
   type: 'test'
   ...
 # Subtest: unknown paths, commands and malformed waits are incomplete
 ok 17 - unknown paths, commands and malformed waits are incomplete
   ---
-  duration_ms: 0.5474
+  duration_ms: 0.3635
   type: 'test'
   ...
 # Subtest: initial paths and default five-second internal wait
 ok 18 - initial paths and default five-second internal wait
   ---
-  duration_ms: 0.2285
+  duration_ms: 0.1362
   type: 'test'
   ...
 # Subtest: invalid contracts and bad sources have no green verdict
 ok 19 - invalid contracts and bad sources have no green verdict
   ---
-  duration_ms: 0.5848
+  duration_ms: 0.4903
   type: 'test'
   ...
 # Subtest: vendor-style mixed records only produce actual startup commands
 ok 20 - vendor-style mixed records only produce actual startup commands
   ---
-  duration_ms: 0.1055
+  duration_ms: 0.1099
   type: 'test'
   ...
 # Subtest: source repair preserves CRLF
 ok 21 - source repair preserves CRLF
   ---
-  duration_ms: 0.2634
+  duration_ms: 0.2428
   type: 'test'
   ...
 # Subtest: browser fixture equals the files that go to mkifs and CI
 ok 22 - browser fixture equals the files that go to mkifs and CI
   ---
-  duration_ms: 1.7041
+  duration_ms: 1.6846
   type: 'test'
   ...
 1..22
@@ -139,4 +139,4 @@ ok 22 - browser fixture equals the files that go to mkifs and CI
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 499.4907
+# duration_ms 720.9601

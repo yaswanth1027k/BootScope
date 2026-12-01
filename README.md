@@ -4,6 +4,8 @@ A startup dependency workbench for QNX SDP 8.0. BootScope reads the inline start
 
 [Watch the 59-second demo](https://www.youtube.com/watch?v=EEnR-O-9l-g) · [Try the codelab](docs/CODELAB.md)
 
+**Verified on QNX OS 8.0.0 in QEMU.** In a cold boot the native reader failed to open `/dev/bs-vehiclebus`. In a second boot with the one-line wait it read synthetic frame 1. QNX SDP 8.0 compiled the three x86_64 probes and built both image files. [Guest serial output](evidence/qnx-guest.txt) · [Build manifest](evidence/native-build.json) · [Reproduce both boots](docs/TARGET.md)
+
 ## Run it in one minute
 
 Extract the repository and open **index.html** in a current desktop browser. Everything runs locally. Select **Cold start**, open the finding at **L10**, return to **Workbench**, and choose **Preview verified wait**. Switch to **Bus offline** with the same change active. The example retains the missing-device failure for inspection.

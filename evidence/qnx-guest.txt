@@ -1,0 +1,36 @@
+BootScope guest: QNX 8.0.0 x86pc
+Condition=warm sequence=original
+Starting the vehicle telemetry gateway
+FIRST_READ available: source=fixture speed_kph=0 sequence=1
+Telemetry startup script finished
+
+BootScope guest: QNX 8.0.0 x86pc
+Condition=warm sequence=repaired
+Starting the vehicle telemetry gateway
+FIRST_READ available: source=fixture speed_kph=0 sequence=1
+Telemetry startup script finished
+
+BootScope guest: QNX 8.0.0 x86pc
+Condition=cold sequence=original
+Starting the vehicle telemetry gateway
+FIRST_READ unavailable: No such file or directory
+Telemetry startup script finished
+
+BootScope guest: QNX 8.0.0 x86pc
+Condition=cold sequence=repaired
+Starting the vehicle telemetry gateway
+FIRST_READ available: source=fixture speed_kph=0 sequence=1
+Telemetry startup script finished
+
+BootScope guest: QNX 8.0.0 x86pc
+Condition=offline sequence=original
+Starting the vehicle telemetry gateway
+FIRST_READ unavailable: No such file or directory
+Telemetry startup script finished
+
+BootScope guest: QNX 8.0.0 x86pc
+Condition=offline sequence=repaired
+Starting the vehicle telemetry gateway
+Unable to access "/dev/bs-vehiclebus" (2)
+FIRST_READ unavailable: No such file or directory
+Telemetry startup script finished

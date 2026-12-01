@@ -20,6 +20,10 @@ Open the buildfiles in `examples/` and inspect `parse`, `analyze` and `suggest` 
 
 ## Demonstration and testing
 
+The Windows build of QNX SDP 8.0 compiled all three telemetry probes with `qcc -Vgcc_ntox86_64`. The original and repaired images each contain the kernel, resource manager, cabin preparation task and reader. Reviewers can inspect the [native build manifest](../evidence/native-build.json) and the two `dumpifs` inventories beside it.
+
+In QEMU, the guest identified itself as QNX 8.0.0. During the original cold boot, the actual first open failed because the resource manager had yet to register its pathname. On a second boot with the wait, the reader received synthetic telemetry frame 1. [Guest serial output](../evidence/qnx-guest.txt) · [Run the same images](TARGET.md)
+
 Open `index.html` and select **Cold start → Preview verified wait → Bus offline**. Use the source-line links to inspect the boot script. Run `node --test` to check the parser, replay logic, repair behavior and CLI. The demonstration video shows the tool functioning on its intended Windows host.
 
 [Watch the 59-second demonstration](https://www.youtube.com/watch?v=EEnR-O-9l-g)

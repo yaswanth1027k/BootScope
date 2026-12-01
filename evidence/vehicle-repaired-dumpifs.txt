@@ -1,0 +1,27 @@
+  Offset     Size    Entry Name
+  400000      f30        0 *.boot
+  400f30      100     ---- Startup-header flags1=0x21 flags2=0 paddr_bias=0
+  401030    30048   403058 startup.*
+  431078       5c     ---- Image-header mountpoint=/
+  4310d4      320     ---- Image-directory
+    ----     ----     ---- Root-dirent
+  432000    f0000     ---- proc/boot/procnto-smp-instr
+    ----     ----     ---- proc
+    ----     ----     ---- proc/boot
+  62b000     2000     ---- proc/boot/bs-cabin-prep
+  62d000     2000     ---- proc/boot/bs-frame-reader
+  628000     3000     ---- proc/boot/bs-vehiclebus
+    ----        9     ---- proc/boot/libc.so -> libc.so.6
+  522000    ad000     ---- proc/boot/libc.so.6
+    ----        d     ---- proc/boot/libgcc_s.so -> libgcc_s.so.1
+  5cf000    1e000     ---- proc/boot/libgcc_s.so.1
+  4313f4       f8     ---- proc/boot/telemetry-startup
+    ----     ----     ---- usr
+    ----     ----     ---- usr/lib
+    ----        d     ---- usr/lib/ldqnx-64.so -> ldqnx-64.so.2
+  5ed000    3b000     ---- usr/lib/ldqnx-64.so.2
+  62f000       44     ---- Image-trailer
+Image SHA512=e16473ea1dbf784005a1f1574ff66d535b8f0eb6ceb5b6d3475d3a3dd1a6d63f5d101eb16ecec7bf66ec3f7106cb1cb9df3a2dd4635db25754f9bd65b29606ec
+Image cksum=0xc1fdcb85
+Startup SHA512=28799e999023576e47d186281b6a114a57259062f0421729775d8dfec5d3822770e5eb06812c872e015881680cb7c81ac2c787e0d490a050c3530d7df8ba8cc4
+Startup cksum=0x48e5e7f6
